@@ -1,1 +1,1 @@
-* [How to use subtitles with the DefaultMediaReceiver app](https://github.com/thibauts/node-castv2-client/wiki/How-to-use-subtitles-with-the-DefaultMediaReceiver-app/_edit)
+* [How to use subtitles with the DefaultMediaReceiver app](https://github.com/thibauts/node-castv2-client/wiki/How-to-use-subtitles-with-the-DefaultMediaReceiver-app)
