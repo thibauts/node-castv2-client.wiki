@@ -4,6 +4,20 @@ The Default Media Receiver supports the usage of subtitles. This article
 explains how you can activate them in your application and how you are able
 to style them.
 
+### Prerequisites
+
+Both your subtitle and video track MUST be hosted on a server supporting [CORS](https://developer.mozilla.org/fr/docs/HTTP/Access_control_CORS). A basic express server exposing the current directory with CORS would look like this :
+
+```javascript
+app.use(function(req, res, next) {
+  if(req.headers.origin) {
+    res.headers['Access-Control-Allow-Origin'] = req.headers.origin;
+  }
+  next();
+});
+
+app.use(express.static(__dirname));
+```
 
 ### Enabling Subtitles
 
@@ -29,15 +43,15 @@ var media = {
   }]
 };
 
-// !!! VTT: You have to tell the Chromecast which trackIds to play with activetrackIds.
+// You have to tell the Chromecast which trackIds to play with activetrackIds.
 player.load(media, { autoplay: true, activeTrackIds: [1] }, function(err, status) {
-  // ... do something while playback ...
+  // ... do something duringplayback ...
 });
 ```
 
-### Toggeling between subtitles while playback
+### Toggling between subtitles during playback
 
-Say you want to switch to an other subtitle track while playback. You can do that
+Say you want to switch to an other subtitle track during playback. You can do that
 by sending an command of the type `EDIT_TRACKS_INFO` to your chromecast device.
 
 ```javascript
@@ -47,9 +61,9 @@ player.media.sessionRequest({
 });
 ```
 
-### Turning off subtitles while playback
+### Turning off subtitles during playback
 
-You can turn off subtitles while playback by sending an empty activeTracksId
+You can turn off subtitles during playback by sending an empty activeTracksId
 array like this:
 
 ```javascript
@@ -61,7 +75,7 @@ player.media.sessionRequest({
 
 ### Subtitle styling
 
-You don't like the subtitle styles? No problem, you can influence
+You don't like the subtitle styles? No problem, you can change
 the styling like this:
 
 ```javascript
@@ -94,13 +108,13 @@ var media = {
 };
 
 player.load(media, { autoplay: true, activeTrackIds: [1] }, function(err, status) {
-  // ... do something while playback ...
+  // ... do something during playback ...
 });
 ```
 
-### Updating subtitle styles while playback
+### Updating subtitle styles during playback
 
-You can also update the subtile styles while playback:
+You can also update the subtile styles during playback:
 
 ```javascript
 player.media.sessionRequest({
