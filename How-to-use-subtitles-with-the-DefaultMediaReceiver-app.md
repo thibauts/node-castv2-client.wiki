@@ -85,7 +85,7 @@ var media = {
   streamType: 'BUFFERED',
   textTrackStyle: {
     backgroundColor: '#FFFFFFFF', // see http://dev.w3.org/csswg/css-color/#hex-notation
-    foregroundColor: '#000FFFF', // see http://dev.w3.org/csswg/css-color/#hex-notation
+    foregroundColor: '#0000FFFF', // see http://dev.w3.org/csswg/css-color/#hex-notation
     edgeType: 'DROP_SHADOW', // can be: "NONE", "OUTLINE", "DROP_SHADOW", "RAISED", "DEPRESSED"
     edgeColor: '#AA00FFFF', // see http://dev.w3.org/csswg/css-color/#hex-notation
     fontScale: 2, // transforms into "font-size: " + (fontScale*100) +"%"
