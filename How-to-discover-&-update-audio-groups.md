@@ -1,9 +1,10 @@
 I use the following code to discover and group Chromecast devices, including Audio groups. These tend to change its address/port when a new master is chosen.
 
 The caller receives up to three arguments:
+
 1. the callback for new discovered devices. The callback will get the name, ip and port.
 2. how frequently to send re-discover commands in ms.
-3.  the callback for updated devices (new IP and/or port). The callback will get the name, ip and port.
+3. the callback for updated devices (new IP and/or port). The callback will get the name, ip and port.
 
 ```
 //multicast-dns scanner (find all devices)
