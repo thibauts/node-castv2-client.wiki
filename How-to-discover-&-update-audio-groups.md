@@ -6,7 +6,7 @@ The caller receives up to three arguments:
 2. how frequently to send re-discover commands in ms.
 3. the callback for updated devices (new IP and/or port). The callback will get the name, ip and port.
 
-```
+```js
 //multicast-dns scanner (find all devices)
 var util = require('util');
 var mdns = require('multicast-dns');
